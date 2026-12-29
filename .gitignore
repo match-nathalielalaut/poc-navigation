@@ -1,0 +1,6 @@
+.DS_Store
+xcuserdata/
+build/
+Tuist/.build/
+.build/
+.swiftpm/

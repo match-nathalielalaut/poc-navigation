@@ -1,0 +1,6 @@
+# Default SwiftLint rules. This file only keeps generated and vendored files out of the lint.
+excluded:
+  - "**/.build"
+  - "**/Derived"
+  - "**/*.xcodeproj"
+  - "**/*.xcworkspace"
